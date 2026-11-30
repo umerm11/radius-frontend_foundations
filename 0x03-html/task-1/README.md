@@ -4,7 +4,7 @@
 * Professional builders
 * Athletes
 ## Pages
-*  `index.html`:  Gym overview, Training zone, Getting started step, Navigation.
+*  `index.html`:  Gym Overview, Training zone, Getting started step, Navigation.
 *  `About.html`: Mission, Facility standard, Coaching approach.
 *  `Schedule.html`: Opening hours, Weekly class timetable.
 *  `Register.html`: Membership, Class signup form.

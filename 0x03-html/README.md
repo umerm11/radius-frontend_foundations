@@ -1,4 +1,4 @@
-# IronPulse Fitness Center
+# Iron Fitness Center
 
 ## Topic
 * A semantic, accessible, W3C-valid 4-page HTML5 site for IronPulse Fitness Center.
