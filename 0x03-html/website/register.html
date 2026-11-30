@@ -53,7 +53,7 @@
                 </fieldset>
                 <fieldset>
                     <legend>Previous Experience</legend>
-                    <label for="experience">Do you have any previous fitness experience?</label>
+                    <label >Do you have any previous fitness experience?</label>
                     <input type="radio" id="experience-yes" name="experience" value="yes">
                     <label for="experience-yes">Yes</label>
                     <input type="radio" id="experience-no" name="experience" value="no">
@@ -66,17 +66,24 @@
                     <label for="password">Password:</label>
                     <input type="password" id="password" name="password" required minlength="6" maxlength="20">
                 </fieldset>
-                <fieldset  required>
+                <fieldset  >
                     <legend>Terms and conditions</legend>
-                    <label for="terms">I agree to the terms and conditions:</label>
-                    <input type="checkbox" id="terms-agree" name="agree">
+                    <label >I agree to the terms and conditions:</label>
+                      <input type="checkbox" id="disagree" name="disagree" >
+                    <label for="disagree">&times;</label>
+                    <input type="checkbox" id="terms-agree" name="terms-agree">
                     <label for="terms-agree">&check;</label>
-                    <input type="checkbox" id="terms-disagree" name="disagree" >
-                    <label for="terms-disagree>">&times;</label>
+                  
             
                     
                 </fieldset>
                 <textarea name="comments" id="comments" cols="50" rows="2" placeholder="Any comments or questions?"></textarea>
             <button type="submit" >submit</button>
             </form>
-        </main></body></html>
+       
+       <img src="images/gym3.jpg" alt="decoritive gym image"  width="100" height="100">
+    </main>
+    <footer>
+        <p>&copy; 2026 Fitness Club. All rights reserved.</p>
+    </footer>
+</body></html>
