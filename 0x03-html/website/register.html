@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>IRON Fitness Center-Register</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+
+    <body>
+        <header>
+            <h1>IRON Fitness Center Registration</h1>
+        </header>
+        <form action="search" method="get">
+        <label for="search">Search:</label>
+        <input type="text" name=" search" id="search" placeholder="Search the site">
+        <button type="submit">Search</button>
+        </form>
+        <nav>
+            <ul>
+                <li><a href="index.html" target="_blank">Home</a></li>
+                <li><a href="about.html" target="_blank">About</a></li>
+                <li><a href="schedule.html" target="_blank">Schedule</a></li>
+                <li><a href="register.html" target="_blank">Register</a></li>
+            </ul>
+        </nav>
+        <main>
+            <form action="submit" method="post">
+                <fieldset>
+                    <legend>User Information</legend>
+                    <label for="fullname">Name:</label>
+                    <input type="text" id="fullname" name="fullname" required minlength="3" maxlength="50">
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" name="age" required min="18" max="60">
+                </fieldset>
+                <fieldset>
+                    <legend>Contact Information</legend>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <label for="phone">Phone:</label>
+                    <input type="tel" id="phone" name="phone" required pattern="[0-9]{3}-[0-9]{4}-[0-9]{4}" placeholder="251-9456-7890">
+                </fieldset>
+                <fieldset>
+                    <legend>Membership Information</legend>
+                    <label for="membership">Membership Type:</label>
+                    <select id="membership" name="membership" required>
+                        <option value="">Select a membership type</option>
+                        <option value="monthly">Monthly</option>
+                        <option value="yearly">Yearly</option>
+                        <option value="lifetime">Lifetime</option>
+                        <option value="student">Student</option>
+                    </select>
+
+                </fieldset>
+                <fieldset>
+                    <legend>Previous Experience</legend>
+                    <label for="experience">Do you have any previous fitness experience?</label>
+                    <input type="radio" id="experience-yes" name="experience" value="yes">
+                    <label for="experience-yes">Yes</label>
+                    <input type="radio" id="experience-no" name="experience" value="no">
+                    <label for="experience-no">No</label>
+                </fieldset>
+                <fieldset>
+                    <legend>Signup Information</legend>
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" required minlength="3" maxlength="20">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required minlength="6" maxlength="20">
+                </fieldset>
+                <fieldset  required>
+                    <legend>Terms and conditions</legend>
+                    <label for="terms">I agree to the terms and conditions:</label>
+                    <input type="checkbox" id="terms-agree" name="agree">
+                    <label for="terms-agree">&check;</label>
+                    <input type="checkbox" id="terms-disagree" name="disagree" >
+                    <label for="terms-disagree>">&times;</label>
+            
+                    
+                </fieldset>
+                <textarea name="comments" id="comments" cols="50" rows="2" placeholder="Any comments or questions?"></textarea>
+            <button type="submit" >submit</button>
+            </form>
+        </main></body></html>
