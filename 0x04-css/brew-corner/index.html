@@ -5,32 +5,38 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Brew-corner</title>
-    <link rel="stylesheet" href="css/base.css">
-    <link rel="stylesheet" href="css/components.css">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="css/tokens.css">
+     <link rel="stylesheet" href="css/base.css">
+     <link rel="stylesheet" href="css/components.css">
+    
 </head>
 
-<body>
-    <header class="site-header">
-        <nav class="site-nav">
-            <a href="#" class="nav-link">Home</a>
-            <a href="#" class="nav-link">Menu</a>
-            <a href="#" class="nav-link">Contact</a>
+<body >
+    
+    <header class="header">
+        <nav class="nav">
+            <a href="#" class="nav__link">Home</a>
+            <a href="#" class="nav__link">Menu</a>
+            <a href="#" class="nav__link">Contact</a>
         </nav>
     </header>
     <main>
-        <h1 id="welcome">Welcome to BREW-CORNER</h1>
+        <h1 class="header__title">Welcome to BREW-CORNER</h1>
         <div class="hero"></div>
-        <div class="menu-card">
-            <h2>Espresso</h2>
+        <div class="card card--featured">
+            <h2 class="card__title">Espresso</h2>
             <p>Strong and rich</p>
             <div class="avatar"></div>
         </div>
-        <div class="menu-card">
-            <h2>Cappuccino</h2>
+        <div class="card">
+            <h2 class="card__title">Cappuccino</h2>
             <p>Smooth with milk foam</p>
         </div>
-        <div class="menu-card">
-            <h2>Macchiato</h2>
+        <div class="card">
+            <h2 class="card__title">Macchiato</h2>
             <p>Espresso with a touch of milk</p>
         </div>
         <div class="specials">
