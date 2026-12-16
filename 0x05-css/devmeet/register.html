@@ -15,11 +15,11 @@
     <main> <h1>Register for DevMeet</h1>
     <form class="form">
        
-        <label  for="name">Name</label>
-        <input placeholder="Type your fullname" id="name" name="name" type="text" required>
-        <label for="email">Email</label>
+        <label  class="form__label--required" for="name">Name</label>
+        <input placeholder="Type your full name" id="name" name="name" type="text" required>
+        <label class="form__label--required" for="email">Email</label>
         <input placeholder="username@email.com" id="email"  name="email" type="email" required>
-        <label for="ticket_type">Ticket type</label>
+        <label class="form__label--required" for="ticket_type">Ticket type</label>
         <select id="ticket_type" name="ticket_type" required>
             <option value="standard">Standard</option>
             <option value="student">Student</option>
