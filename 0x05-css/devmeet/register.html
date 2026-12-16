@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/base.css">
+    <title>Register</title>
+</head>
+<body>
+    <main> <h1>Register for DevMeet</h1>
+    <form class="form">
+       
+        <label  for="name">Name</label>
+        <input placeholder="Type your fullname" id="name" name="name" type="text" required>
+        <label for="email">Email</label>
+        <input placeholder="username@email.com" id="email"  name="email" type="email" required>
+        <label for="ticket_type">Ticket type</label>
+        <select id="ticket_type" name="ticket_type" required>
+            <option value="standard">Standard</option>
+            <option value="student">Student</option>
+            <option value="vip">VIP</option>
+        </select>
+        <button class="button" type="submit">Register</button>
+    </form>
+    </main>
+</body>
+</html>
